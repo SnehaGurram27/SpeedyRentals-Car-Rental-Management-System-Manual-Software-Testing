@@ -22,5 +22,5 @@ This repository contains the manual software testing documentation for the Speed
 - Defect Report
 - Test Summary Report
 
-- ## Author
-- Sneha Gurram
+## Author
+Sneha Gurram
